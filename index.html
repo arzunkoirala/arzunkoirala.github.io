@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arzun Koirala, Graphic Designer in Nepal</title>
+<meta name="description" content="Portfolio of Arzun Koirala, a graphic designer in Bharatpur, Nepal working on branding, typography and visual design.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8f7;--ink:#15302d;--muted:#54716d;--teal:#8cc7bf;--deep:#276e66;--mist:#dcecea;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1e1c;--ink:#e3f1ee;--muted:#98b5b0;--teal:#4f9a91;--deep:#94d3ca;--mist:#19312e;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.7 Manrope,system-ui,sans-serif;padding:0 clamp(20px,5vw,72px)}
+h1,h2,h3,.logo,.big{font-family:Sora,system-ui,sans-serif;font-weight:300;letter-spacing:-.03em;line-height:1.15}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:24px 0}
+.logo{font-weight:600;text-decoration:none}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--deep)}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;gap:32px}
+h1{font-size:clamp(3.6rem,15vw,13rem);line-height:.95;letter-spacing:-.05em}
+h1 .word{display:block;white-space:nowrap}
+h1 span span{display:inline-block;font-weight:200;transition:font-weight .25s}
+.hero p{font-size:clamp(1.1rem,2vw,1.5rem);max-width:30ch;color:var(--muted)}
+section{padding:96px 0;scroll-margin-top:0}
+h2{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:40px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:48px 0 16px}
+h3{font-size:1.25rem}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--teal);background:none;color:var(--ink);cursor:pointer;font-size:1.1rem;margin-left:8px}
+.arrows button:hover{background:var(--mist)}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+figure{flex:0 0 min(82%,520px);scroll-snap-align:start}
+.shot{display:block;width:100%;aspect-ratio:4/3;background:var(--mist);border:0;cursor:zoom-in;position:relative;overflow:hidden;color:var(--muted);font:inherit}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:10px}
+figcaption span{color:var(--muted)}
+dialog{margin:auto;border:0;background:transparent;max-width:94vw;cursor:zoom-out}
+dialog img{display:block;max-width:100%;max-height:90vh}
+dialog::backdrop{background:rgba(8,22,20,.92)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px}
+.big{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+.job{border-top:1px solid var(--teal);padding:18px 0}
+.job p{color:var(--muted)}
+.skills{list-style:none;display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:64px;font:200 clamp(1.8rem,5vw,3.8rem)/1.4 Sora,sans-serif}
+.skills li:hover{font-weight:600;color:var(--deep)}
+form{display:grid;gap:20px}
+label{display:grid;gap:4px;font-weight:600}
+input,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--teal);color:var(--ink);font:400 1rem Manrope,sans-serif;padding:10px 0;resize:vertical}
+.send{justify-self:start;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:14px 32px;font:600 1rem Manrope,sans-serif;cursor:pointer}
+.send:disabled{opacity:.5}
+.hp{display:none}
+.links{list-style:none;margin-top:24px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--teal);padding:24px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}h1 span span{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">Arzun Koirala</a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <h1 aria-label="Arzun Koirala"><span class="word">Arzun</span><span class="word">Koirala</span></h1>
+    <p>Graphic designer in Bharatpur, Nepal. I make brands clear, minimal and easy to remember.</p>
+  </div>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div id="galleries"></div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="split">
+      <p class="big">I design modern, simple work that helps people notice a brand and remember it. Typography and visual hierarchy are where I'm strongest.</p>
+      <div>
+        <div class="job"><h3>Simnyx Technologies Pvt. Ltd.</h3><p>Graphic Designer, Sep 2025 to present</p></div>
+        <div class="job"><h3>Bihani Tech Pvt. Ltd.</h3><p>Graphic Designer, Oct 2023 to Sep 2025</p></div>
+        <div class="job"><h3>Bachelor of Computer Application</h3><p>Oxford College of Engineering and Management</p></div>
+      </div>
+    </div>
+    <ul class="skills"><li>Branding</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Premiere Pro</li></ul>
+  </section>
+
+  <section id="contact">
+    <h2>Got a project? Tell me about it.</h2>
+    <div class="split">
+      <form id="form" action="https://formsubmit.co/arzunkoirala@gmail.com" method="POST">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>What do you need?<textarea name="message" rows="4" required></textarea></label>
+        <input type="hidden" name="_subject" value="New message from your portfolio">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+        <button class="send">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+      <div>
+        <p class="big">Or reach me directly.</p>
+        <ul class="links">
+          <li><a href="mailto:arzunkoirala@gmail.com">arzunkoirala@gmail.com</a></li>
+          <li><a href="https://wa.me/9779845955517" target="_blank" rel="noopener">WhatsApp +977 9845955517</a></li>
+          <li><a href="https://www.linkedin.com/in/arjunkoirala/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/arzun.koirala/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><span>© <span id="year"></span> Arzun Koirala</span><span>Bharatpur, Nepal</span></footer>
+<dialog id="viewer"><img alt=""></dialog>
+
+<script>
+/* ===== ADD YOUR WORK HERE =====
+   Upload images to an "images" folder in your repo.
+   Each line is: ["file path", "project name", "type of work"]
+   Add or delete lines as you like. */
+const galleries = {
+  "Branding": [
+    ["images/brand-1.jpg", "Project name", "Logo and identity"],
+    ["images/brand-2.jpg", "Project name", "Brand guidelines"],
+    ["images/brand-3.jpg", "Project name", "Packaging"]
+  ],
+  "Social and print": [
+    ["images/post-1.jpg", "Project name", "Social media"],
+    ["images/post-2.jpg", "Project name", "Poster"],
+    ["images/post-3.jpg", "Project name", "Brochure"]
+  ]
+};
+
+const $ = s => document.querySelector(s);
+const viewer = $("#viewer");
+
+for (const [title, items] of Object.entries(galleries)) {
+  const box = document.createElement("div");
+  box.innerHTML = `<div class="row"><h3>${title}</h3><div class="arrows">
+    <button aria-label="Previous ${title}">←</button><button aria-label="Next ${title}">→</button></div></div>
+    <div class="track">${items.map(([src, name, type]) => `<figure>
+      <button class="shot" aria-label="View ${name}">Add ${src}<img src="${src}" alt="${name}, ${type}" loading="lazy" onerror="this.remove()"></button>
+      <figcaption>${name}<span>${type}</span></figcaption></figure>`).join("")}</div>`;
+  const track = box.querySelector(".track");
+  box.querySelectorAll(".arrows button").forEach((b, i) =>
+    b.onclick = () => track.scrollBy({left: (i ? 1 : -1) * (track.firstElementChild.offsetWidth + 16), behavior: "smooth"}));
+  $("#galleries").append(box);
+}
+
+$("#galleries").onclick = e => {
+  const img = e.target.closest(".shot")?.querySelector("img");
+  if (!img) return;
+  viewer.firstElementChild.src = img.src;
+  viewer.firstElementChild.alt = img.alt;
+  viewer.showModal();
+};
+viewer.onclick = () => viewer.close();
+
+/* Name gets bolder near the cursor or finger */
+document.querySelectorAll("h1 .word").forEach(w =>
+  w.innerHTML = [...w.textContent].map(c => `<span aria-hidden="true">${c}</span>`).join(""));
+const letters = [...document.querySelectorAll("h1 span span")];
+$(".hero").addEventListener("pointermove", e => letters.forEach(l => {
+  const r = l.getBoundingClientRect();
+  const d = Math.hypot(e.clientX - r.x - r.width / 2, e.clientY - r.y - r.height / 2);
+  l.style.fontWeight = Math.round(Math.max(200, 800 - d * 2));
+}));
+$(".hero").addEventListener("pointerleave", () => letters.forEach(l => l.style.fontWeight = ""));
+
+/* Contact form */
+$("#form").onsubmit = async e => {
+  e.preventDefault();
+  const form = e.target, button = form.querySelector(".send"), status = $("#status");
+  button.disabled = true;
+  status.textContent = "Sending...";
+  try {
+    const res = await fetch("https://formsubmit.co/ajax/arzunkoirala@gmail.com", {
+      method: "POST", headers: {Accept: "application/json"}, body: new FormData(form)
+    });
+    const data = await res.json();
+    if (!res.ok || String(data.success) !== "true") throw new Error();
+    form.reset();
+    status.textContent = "Message sent. I'll get back to you soon.";
+  } catch {
+    status.textContent = "That didn't go through. Please email arzunkoirala@gmail.com instead.";
+  }
+  button.disabled = false;
+};
+
+$("#year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
